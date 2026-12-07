@@ -1,200 +1,105 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=SANA%20YASWANTH%20RAJ%20MOULI&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20Systems%20Engineer%20%E2%80%94%20I%20ship%20real%20systems%2C%20not%20demos&descAlignY=58&descSize=16&animation=fadeIn" />
+<img src="assets/banner.svg" alt="Sana Yaswanth Raj Mouli - Independent AI Systems Engineer" width="100%"/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=I+build+multi-model+AI+agents;Go+%C2%B7+Python+%C2%B7+TypeScript+backends+and+platforms;Shipped+Loom%2C+FinFlow+and+Albus+end+to+end;Open+to+remote+and+international+roles)](https://github.com/yash249114)
+
+<img src="assets/status.svg" alt="Open to work: remote and international roles" width="82%"/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-yaswanthrajmouli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yaswanthrajmouli)
+[![Email](https://img.shields.io/badge/Email-yaswanthrajmouli14@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yaswanthrajmouli14@gmail.com)
+[![Loom](https://img.shields.io/badge/Loom-live_site-f472b6?style=for-the-badge)](https://loom-eight-omega.vercel.app)
 
 </div>
 
-<div align="center">
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&multiline=false&width=700&lines=Multi-model+AI+agent+architect;Distributed+systems+%E2%80%94+3+production+apps+deployed;TypeScript+%7C+Go+%7C+Python+%7C+FastAPI+%7C+Next.js;Open+to+remote+%2F+international+roles)](https://git.io/typing-svg)
+## `whoami`
 
-</div>
-
----
-
-```
-SYSTEM:   ACTIVE   ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-ENGINEER: Sana Yaswanth Raj Mouli  │  AI & Data Science  │  KL University (9.4 GPA)
-LOCATION: Vijayawada, India        │  Open: Remote · EU · Singapore · International
-STATUS:   Building at the intersection of AI infra, developer tools & distributed systems
+```text
+name       Sana Yaswanth Raj Mouli (Yashwanth)
+role       Independent AI Systems Engineer
+studying   B.Tech AI & Data Science, KL University, CGPA 9.4, graduating May 2027
+based in   Andhra Pradesh, India
+focus      multi-model AI agents, backend services, ML-powered products
+certified  AWS Cloud Practitioner
 ```
 
----
-
-## ◈ DEPLOYED SYSTEMS
-
-> Three production systems. Real traffic. Real metrics.
+## Featured projects
 
 <table>
 <tr>
-<td width="33%" valign="top">
-
-### ⬡ LOOM
-**Multi-Model AI Coding Agent**
-
-CLI-native agent with intelligent model routing across 5 LLM providers via OpenRouter. Zero vendor lock-in.
-
-```
-Stack   TypeScript · Node.js · Ink CLI
-Models  qwen3-coder · gemini-2.5-flash
-        llama-3.3-70b
-Tests   97 / 97 passing (Vitest)
-Arch    3-tier fallback · local Ollama
-```
-
-[![Repo](https://img.shields.io/badge/→%20github-0f0c29?style=flat&logo=github)](https://github.com/yash249114/loom)
-
-</td>
-<td width="33%" valign="top">
-
-### ⬡ FINFLOW
-**Distributed Fintech Platform**
-
-3-service architecture with ML forecasting and Redis-backed caching delivering measurable latency gains.
-
-```
-Stack   Go+Gin · FastAPI · Next.js 14
-DB      PostgreSQL · Upstash Redis
-ML      Holt-Winters forecasting
-Perf    118× latency improvement
-Infra   Docker · Render · Vercel
-```
-
-[![Repo](https://img.shields.io/badge/→%20github-0f0c29?style=flat&logo=github)](https://github.com/yash249114)
-
-</td>
-<td width="33%" valign="top">
-
-### ⬡ ALBUS
-**AI Proctored Assessment Platform**
-
-Real-time exam integrity system with WebSocket-driven monitoring and LLM-powered evaluation.
-
-```
-Stack   FastAPI · React · MongoDB
-RT      WebSockets
-LLM     OpenRouter (gemma-3-12b-it)
-Roles   Primis · Company · Student
-Infra   Render · Vercel · Atlas
-```
-
-[![Repo](https://img.shields.io/badge/→%20github-0f0c29?style=flat&logo=github)](https://github.com/yash249114)
-
-</td>
+<td width="50%" align="center"><a href="https://github.com/yash249114/loom"><img src="assets/card-loom.svg" alt="Loom" width="100%"/></a></td>
+<td width="50%" align="center"><a href="https://github.com/yash249114/finflow"><img src="assets/card-finflow.svg" alt="FinFlow" width="100%"/></a></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/yash249114/ai-proctoring-platform"><img src="assets/card-albus.svg" alt="Albus" width="100%"/></a></td>
+<td width="50%" align="center"><a href="https://github.com/yash249114/Indian-Sign-Language-Translation"><img src="assets/card-isl.svg" alt="Indian Sign Language Translation" width="100%"/></a></td>
 </tr>
 </table>
 
----
+<details>
+<summary><b>What each one does</b></summary>
 
-## ◈ CORE ARSENAL
+| Project | What it is | Verified facts |
+|---|---|---|
+| [**Loom**](https://github.com/yash249114/loom) | Prompt-first terminal coding agent. Routes each task to the best model, runs tools behind a safety gate, then verifies with lint/build. | TypeScript, Node.js, Ink TUI. 315/315 Vitest tests. Fallback chain: cloud primary, cloud fallback, local Ollama. Local TF-IDF repo indexing. v0.1.0-beta, MIT. |
+| [**FinFlow**](https://github.com/yash249114/finflow) | Upload a messy bank CSV, get ML-categorized transactions, a 30/60/90-day cash-flow forecast and an AI copilot. | Go API, FastAPI ML service, Next.js dashboard. 97.4% categorization accuracy (TF-IDF + Logistic Regression). Redis caching 3,700 ms to 31 ms. |
+| [**Albus**](https://github.com/yash249114/ai-proctoring-platform) | Coding assessments with live AI proctoring, a sandboxed multi-language judge, LLM code review and recruiter analytics. | FastAPI, MongoDB, React 18, Vite, Monaco. [Live demo](https://ai-proctoring-platform.vercel.app). |
+| [**ISL Translation**](https://github.com/yash249114/Indian-Sign-Language-Translation) | KL University capstone: real-time ISL fingerspelling (A-Z, 1-9) to text, then translation and speech. | MediaPipe landmarks, MLP classifier 99.36% on held-out test data, translation into 5 Indian languages, offline TTS. |
 
-<div align="center">
+</details>
 
-**Languages**
+**More:** [MediAssist AI](https://github.com/yash249114/mediassist-ai) (Gemini health-information assistant) · [Kloset](https://github.com/yash249114/kloset) (Go + Next.js fashion rental marketplace) · [Financial Doc Agent](https://github.com/yash249114/financial_doc_agent) (OCR + Gemini document analyzer) · [Portfolio](https://github.com/yash249114/portfolio) (Three.js landing pages) · [Expense Tracker](https://github.com/yash249114/expense-tracker) (vanilla JS)
 
-![Python](https://img.shields.io/badge/Python-0f0c29?style=for-the-badge&logo=python&logoColor=A78BFA)
-![TypeScript](https://img.shields.io/badge/TypeScript-0f0c29?style=for-the-badge&logo=typescript&logoColor=A78BFA)
-![Go](https://img.shields.io/badge/Go-0f0c29?style=for-the-badge&logo=go&logoColor=A78BFA)
-![JavaScript](https://img.shields.io/badge/JavaScript-0f0c29?style=for-the-badge&logo=javascript&logoColor=A78BFA)
+## How I build
 
-**AI / ML**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-0f0c29?style=for-the-badge&logo=fastapi&logoColor=A78BFA)
-![PyTorch](https://img.shields.io/badge/PyTorch-0f0c29?style=for-the-badge&logo=pytorch&logoColor=A78BFA)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-0f0c29?style=for-the-badge&logo=scikit-learn&logoColor=A78BFA)
-![OpenAI](https://img.shields.io/badge/OpenRouter-0f0c29?style=for-the-badge&logo=openai&logoColor=A78BFA)
-
-**Frontend**
-
-![Next.js](https://img.shields.io/badge/Next.js-0f0c29?style=for-the-badge&logo=next.js&logoColor=A78BFA)
-![React](https://img.shields.io/badge/React-0f0c29?style=for-the-badge&logo=react&logoColor=A78BFA)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-0f0c29?style=for-the-badge&logo=tailwindcss&logoColor=A78BFA)
-
-**Backend & Infra**
-
-![Node.js](https://img.shields.io/badge/Node.js-0f0c29?style=for-the-badge&logo=node.js&logoColor=A78BFA)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f0c29?style=for-the-badge&logo=postgresql&logoColor=A78BFA)
-![Redis](https://img.shields.io/badge/Redis-0f0c29?style=for-the-badge&logo=redis&logoColor=A78BFA)
-![MongoDB](https://img.shields.io/badge/MongoDB-0f0c29?style=for-the-badge&logo=mongodb&logoColor=A78BFA)
-![Docker](https://img.shields.io/badge/Docker-0f0c29?style=for-the-badge&logo=docker&logoColor=A78BFA)
-![GitHub Actions](https://img.shields.io/badge/GH_Actions-0f0c29?style=for-the-badge&logo=githubactions&logoColor=A78BFA)
-
-</div>
-
----
-
-## ◈ METRICS
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.shion.dev/api?username=yash249114&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&bg_color=0f0c29&title_color=A78BFA&icon_color=7C3AED&text_color=e2e8f0" />
-<img height="160" src="https://streak-stats.demolab.com/?user=yash249114&theme=midnight-purple&hide_border=true&background=0f0c29&ring=A78BFA&fire=7C3AED&currStreakLabel=A78BFA" />
-
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=yash249114&theme=midnight-purple&hide_border=true&layout=compact&bg_color=0f0c29&title_color=A78BFA&text_color=e2e8f0" />
-
-</div>
-
----
-
-## ◈ LEETCODE SIGNAL
-
-<div align="center">
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-222%2B%20problems%20solved-A78BFA?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0f0c29)](https://leetcode.com)
-
-```
-Rating   ~1,356   │   Badge   100 Days 2026   │   Problems   222+
+```mermaid
+flowchart LR
+    A[Problem] --> B[Design the data flow]
+    B --> C[Go / FastAPI services]
+    C --> D[Tests and CI]
+    D --> E[Deploy: Docker, Vercel, Render]
+    E --> F[Measure and cache]
+    F -->|iterate| B
 ```
 
-> Consistent. Daily. Signal over noise.
-
-</div>
-
----
-
-## ◈ ACTIVITY
+## Stack
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=yash249114&bg_color=0f0c29&color=A78BFA&line=7C3AED&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<img src="https://skillicons.dev/icons?i=go,python,ts,js,nodejs,fastapi,nextjs,react,tailwind,postgres,mongodb,redis,docker,githubactions,linux,vercel&perline=8" alt="Skills"/>
 
 </div>
 
----
+| Area | Tools |
+|---|---|
+| **Languages** | Go, Python, TypeScript, JavaScript, SQL |
+| **Backend** | Gin, Fiber, FastAPI, Node.js, REST APIs, JWT auth |
+| **Frontend** | Next.js, React, Vite, Tailwind CSS, Three.js |
+| **Data and ML** | PostgreSQL, MongoDB, Redis, scikit-learn, MediaPipe, TF-IDF retrieval |
+| **AI** | OpenRouter, Gemini, Groq, OpenAI, Ollama integrations; multi-model routing and fallback |
+| **Infra** | Docker, Docker Compose, GitHub Actions, Linux/WSL2, Vercel, Render |
 
-## ◈ CURRENT OBJECTIVE
-
-```bash
-$ ./status.sh
-
-TARGET    International Remote · EU · Singapore · Founding Engineer roles
-TIMELINE  August 2026 hard deadline
-FOCUS     AI Engineering · Backend Infra · Full Stack · Developer Tools
-OPEN_TO   Internship → Full-time conversion │ Direct full-time offers
-
-$ _
-```
-
----
-
-## ◈ CONNECT
+## Stats
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yaswanth%20Raj%20Mouli-A78BFA?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0c29)](https://linkedin.com/in/yaswanthrajmouli)
-[![Email](https://img.shields.io/badge/Email-yaswanthrajmouli14%40gmail.com-A78BFA?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f0c29)](mailto:yaswanthrajmouli14@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-yash249114-A78BFA?style=for-the-badge&logo=github&logoColor=white&labelColor=0f0c29)](https://github.com/yash249114)
+<img height="160" src="https://github-readme-stats.shion.dev/api?username=yash249114&theme=midnight-purple&hide_border=true&include_all_commits=true&show_icons=true&bg_color=120d2e&title_color=A78BFA&icon_color=38BDF8&text_color=e2e8f0" alt="GitHub stats"/>
+<img height="160" src="https://streak-stats.demolab.com/?user=yash249114&theme=midnight-purple&hide_border=true&background=120d2e&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA" alt="Streak"/>
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-222%2B_solved_%C2%B7_1%2C350%2B_contest_rating-A78BFA?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=120d2e)](https://leetcode.com)
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=yash249114&bg_color=120d2e&color=A78BFA&line=38BDF8&point=ffffff&area=true&hide_border=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
 
 </div>
 
----
+## Let's talk
+
+I am looking for backend, AI-systems and platform engineering roles, remote or international, plus internships. Email is the fastest way to reach me: [yaswanthrajmouli14@gmail.com](mailto:yaswanthrajmouli14@gmail.com).
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:120d2e,50:6d28d9,100:0b1226&height=110&section=footer&animation=fadeIn" width="100%" alt=""/>
 
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=yash249114&color=7C3AED&style=flat-square&label=PROFILE+VIEWS" />
 </div>

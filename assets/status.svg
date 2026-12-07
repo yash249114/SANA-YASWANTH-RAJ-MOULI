@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-label="Status: open to remote and international roles">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#120d2e"/><stop offset="1" stop-color="#05060f"/></linearGradient></defs>
+<rect width="900" height="120" rx="16" fill="url(#g)" stroke="#a78bfa" stroke-opacity=".6"/>
+<circle cx="40" cy="38" r="7" fill="#34d399"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<circle cx="40" cy="38" r="7" fill="none" stroke="#34d399"><animate attributeName="r" values="7;18" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="64" y="44" font-family="Consolas,Menlo,monospace" font-size="18" fill="#34d399" letter-spacing="2">OPEN TO WORK</text>
+<text x="40" y="78" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#e2e8f0">Remote and international roles · Backend, AI systems, platform engineering</text>
+<text x="40" y="102" font-family="Consolas,Menlo,monospace" font-size="14" fill="#a78bfa">internships: now  ·  remote full-time: from Jan 2027  ·  fixed-term contracts: ok</text></svg>
